@@ -8,7 +8,7 @@ workflows:
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier:  com.EphemeralSip.WV77Applicatio # bundle
+        bundle_identifier:  com.EphemeralSip.WV77Application # bundle
       vars:
         APP_ID:  6749518586 # APP ID here
       flutter: stable
